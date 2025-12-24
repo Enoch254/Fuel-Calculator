@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FuelCalc Pro - Kenya Edition</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+    <div class="app-container">
+        <header>
+            <div class="logo">
+                <i class="fas fa-gas-pump"></i> FuelCalc <span class="accent">Pro</span>
+            </div>
+            <p class="subtitle">Kenya's Premium Fuel Estimator</p>
+        </header>
+
+        <main>
+            <div class="calculator-grid">
+                <!-- Configuration Section -->
+                <section class="input-card">
+                    <h2><i class="fas fa-globe"></i> Region Settings</h2>
+                    <div class="form-group">
+                        <label for="country-select">Select Country</label>
+                        <select id="country-select">
+                            <option value="KE" selected>Kenya (KES)</option>
+                            <option value="UG">Uganda (UGX)</option>
+                            <option value="TZ">Tanzania (TZS)</option>
+                            <option value="RW">Rwanda (RWF)</option>
+                            <option value="ET">Ethiopia (ETB)</option>
+                            <option value="SS">South Sudan (SSP)</option>
+                            <option value="CD">DR Congo (CDF)</option>
+                            <option value="BI">Burundi (BIF)</option>
+                            <option value="SO">Somalia (SOS)</option>
+                        </select>
+                    </div>
+                </section>
+
+                <!-- ... Map Section ... -->
+                <div id="map-container" class="map-card"></div>
+
+                <!-- Trip Details Section (Restored) -->
+                <section class="input-card">
+                    <h2><i class="fas fa-map-marked-alt"></i> Trip Details</h2>
+
+                    <div class="form-group">
+                        <label>Start Location:</label>
+                        <div id="geocoder-start" class="geocoder-box"></div>
+                        <input type="hidden" id="start-coords">
+                    </div>
+
+                    <div class="form-group">
+                        <label>Destination:</label>
+                        <div id="geocoder-end" class="geocoder-box"></div>
+                        <input type="hidden" id="end-coords">
+                    </div>
+
+                    <div class="form-group grid-2">
+                        <div>
+                            <label>Distance (km):</label>
+                            <input type="number" id="manual-distance" placeholder="0.0" readonly
+                                style="background-color: #f3f4f6;">
+                        </div>
+                        <div class="checkbox-container">
+                            <label class="checkbox-label">
+                                <input type="checkbox" id="round-trip">
+                                <span class="checkmark"></span>
+                                Round Trip
+                            </label>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Vehicle Selection Container (3 Cards) -->
+                <div class="calculator-grid"
+                    style="grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1rem; margin-bottom: 2rem;">
+
+                    <!-- 1. Petrol Cars -->
+                    <section class="input-card petrol-card" style="border-top: 5px solid #10b981;">
+                        <h2><i class="fas fa-car"></i> Petrol Cars</h2>
+                        <div class="form-group">
+                            <select id="petrol-dropdown" class="vehicle-dropdown">
+                                <option value="" selected>Loading 1996-2024 Cars...</option>
+                            </select>
+                        </div>
+                    </section>
+
+                    <!-- 2. Diesel Cars -->
+                    <section class="input-card diesel-card" style="border-top: 5px solid #f59e0b;">
+                        <h2><i class="fas fa-car-side"></i> Diesel Cars</h2>
+                        <div class="form-group">
+                            <select id="diesel-dropdown" class="vehicle-dropdown">
+                                <option value="" selected>Loading Diesel Cars...</option>
+                            </select>
+                        </div>
+                    </section>
+
+                    <!-- 3. Heavy Trucks/Lorries -->
+                    <section class="input-card truck-card" style="border-top: 5px solid #8b5cf6;">
+                        <h2><i class="fas fa-truck-moving"></i> Lorries & Trucks</h2>
+                        <div class="form-group">
+                            <select id="truck-dropdown" class="vehicle-dropdown">
+                                <option value="" selected>Loading Trucks...</option>
+                            </select>
+                        </div>
+
+                        <!-- Lorry Specific Inputs -->
+                        <div id="lorry-options"
+                            style="margin-top: 1rem; padding-top: 1rem; border-top: 1px dashed #e5e7eb;">
+                            <div class="form-group">
+                                <label><i class="fas fa-weight-hanging"></i> Load Factor</label>
+                                <select id="load-factor">
+                                    <option value="1.0" selected>Empty / Light Load</option>
+                                    <option value="0.85">Half Load</option>
+                                    <option value="0.7">Full Load</option>
+                                    <option value="0.55">Overloaded (Heavy)</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label><i class="fas fa-mountain"></i> Terrain</label>
+                                <select id="terrain-factor">
+                                    <option value="1.0" selected>Flat Tarmac</option>
+                                    <option value="0.8">Hilly / Climbing</option>
+                                    <option value="0.6">Off-road / Steep / Rough</option>
+                                </select>
+                            </div>
+                        </div>
+                    </section>
+                </div>
+
+                <!-- Parameters & Calc -->
+                <div class="input-card">
+                    <h2><i class="fas fa-sliders-h"></i> Trip Variables</h2>
+
+                    <!-- Conditions -->
+                    <div class="split-vehicle-container">
+                        <div class="form-group">
+                            <label for="load-factor">Vehicle Load</label>
+                            <select id="load-factor">
+                                <option value="1.0" selected>Normal Load (1.0x)</option>
+                                <option value="0.9">Medium Load (0.9x)</option>
+                                <option value="0.75">Heavy Load (0.75x)</option>
+                                <option value="0.6">Overloaded (0.6x)</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="terrain-factor">Terrain Type</label>
+                            <select id="terrain-factor">
+                                <option value="1.0" selected>Flat Road (1.0x)</option>
+                                <option value="0.85">Hilly/Curved (0.85x)</option>
+                                <option value="0.7">Mountainous/Rough (0.7x)</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <input type="hidden" id="selected-vehicle-id">
+
+                    <div class="form-group">
+                        <div class="price-inputs">
+                            <div class="price-group">
+                                <label for="petrol-price">Petrol Price</label>
+                                <div class="input-wrapper">
+                                    <span class="currency">KES</span>
+                                    <input type="number" id="petrol-price" placeholder="180">
+                                </div>
+                            </div>
+                            <div class="price-group">
+                                <label for="diesel-price">Diesel Price</label>
+                                <div class="input-wrapper">
+                                    <span class="currency">KES</span>
+                                    <input type="number" id="diesel-price" placeholder="170">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <button id="calculate-btn" class="cta-button">
+                        Calculate Cost <i class="fas fa-arrow-right"></i>
+                    </button>
+                    <div id="error-message" class="error-msg" style="display:none; color: red; font-weight: bold;">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Results Section (Always Visible) -->
+            <div id="results-section" class="results-card">
+                <h3><i class="fas fa-calculator"></i> Estimated Trip Cost</h3>
+
+                <div class="results-grid">
+                    <div class="result-item">
+                        <span class="label">Distance</span>
+                        <span class="value" id="res-distance">-- km</span>
+                    </div>
+                    <div class="result-item">
+                        <span class="label">Fuel Needed</span>
+                        <span class="value" id="res-liters">-- L</span>
+                    </div>
+                    <div class="result-item">
+                        <span class="label">Fuel Info</span>
+                        <span class="value" id="res-fuel-details">--</span>
+                    </div>
+                    <div class="result-item highlight">
+                        <span class="label">Total Cost</span>
+                        <span class="value" id="res-cost">KES 0.00</span>
+                    </div>
+                </div>
+
+                <div class="vehicle-info">
+                    <small>Vehicle: <span id="res-vehicle">Select Car</span> (~<span id="res-kpl">--</span>
+                        km/l)</small>
+                </div>
+            </div>
+
+            <!-- Enhanced Disclaimer (Always Visible) -->
+            <div class="disclaimer-container">
+                <div class="disclaimer error-note">
+                    <p><strong>⚠️ Warning:</strong> This is just an <strong>ESTIMATE</strong>. Actual fuel consumption
+                        depends on:</p>
+                    <ul>
+                        <li>Vehicle Load & Passengers</li>
+                        <li>Traffic Conditions</li>
+                        <li>Driving Style & Tyre Pressure</li>
+                    </ul>
+                </div>
+                <div class="disclaimer advice-note">
+                    <p>💡 <strong>Tip:</strong> Always carry <strong>extra money</strong> for miscellaneous costs and
+                        emergency fuel.</p>
+                    <p>Happy Travels! 🚗✈️</p>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- Mapbox GL JS -->
+    <script src='https://api.mapbox.com/mapbox-gl-js/v2.15.0/mapbox-gl.js'></script>
+    <link href='https://api.mapbox.com/mapbox-gl-js/v2.15.0/mapbox-gl.css' rel='stylesheet' />
+
+    <!-- Mapbox Geocoder -->
+    <script
+        src="https://api.mapbox.com/mapbox-gl-js/plugins/mapbox-gl-geocoder/v5.0.0/mapbox-gl-geocoder.min.js"></script>
+    <link rel="stylesheet"
+        href="https://api.mapbox.com/mapbox-gl-js/plugins/mapbox-gl-geocoder/v5.0.0/mapbox-gl-geocoder.css"
+        type="text/css">
+
+    <script src="{{ url_for('static', filename='js/fuel_logic_v8.js') }}"></script>
+</body>
+
+</html>

@@ -1,0 +1,5852 @@
+[
+  {
+    "type": "Car",
+    "model": "Toyota Corolla (NZE/Fielder)",
+    "year": 1996,
+    "engine_type": "1500cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 13.7
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Vitz/Yaris",
+    "year": 1996,
+    "engine_type": "1000cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 18.0
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Probox/Succeed",
+    "year": 1996,
+    "engine_type": "1500cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 12.7
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Premio/Allion",
+    "year": 1996,
+    "engine_type": "1800cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 11.6
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Land Cruiser",
+    "year": 1996,
+    "engine_type": "4200cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 7.7
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Prado",
+    "year": 1996,
+    "engine_type": "3000cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 8.9
+  },
+  {
+    "type": "Car",
+    "model": "Nissan Note",
+    "year": 1996,
+    "engine_type": "1200cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 15.6
+  },
+  {
+    "type": "Car",
+    "model": "Nissan X-Trail",
+    "year": 1996,
+    "engine_type": "2000cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 9.6
+  },
+  {
+    "type": "Car",
+    "model": "Subaru Forester",
+    "year": 1996,
+    "engine_type": "2000cc Turbo",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 9.3
+  },
+  {
+    "type": "Car",
+    "model": "Mazda Demio",
+    "year": 1996,
+    "engine_type": "1300cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 17.9
+  },
+  {
+    "type": "Car",
+    "model": "Volkswagen Golf",
+    "year": 1996,
+    "engine_type": "1400cc TSI",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 11.9
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Corolla (NZE/Fielder)",
+    "year": 1997,
+    "engine_type": "1500cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 14.6
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Vitz/Yaris",
+    "year": 1997,
+    "engine_type": "1000cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 18.4
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Probox/Succeed",
+    "year": 1997,
+    "engine_type": "1500cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 12.9
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Premio/Allion",
+    "year": 1997,
+    "engine_type": "1800cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 12.1
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Land Cruiser",
+    "year": 1997,
+    "engine_type": "4200cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 8.0
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Prado",
+    "year": 1997,
+    "engine_type": "3000cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 8.7
+  },
+  {
+    "type": "Car",
+    "model": "Nissan Note",
+    "year": 1997,
+    "engine_type": "1200cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 16.0
+  },
+  {
+    "type": "Car",
+    "model": "Nissan X-Trail",
+    "year": 1997,
+    "engine_type": "2000cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 10.4
+  },
+  {
+    "type": "Car",
+    "model": "Subaru Forester",
+    "year": 1997,
+    "engine_type": "2000cc Turbo",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 9.4
+  },
+  {
+    "type": "Car",
+    "model": "Mazda Demio",
+    "year": 1997,
+    "engine_type": "1300cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 17.7
+  },
+  {
+    "type": "Car",
+    "model": "Volkswagen Golf",
+    "year": 1997,
+    "engine_type": "1400cc TSI",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 11.7
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Corolla (NZE/Fielder)",
+    "year": 1998,
+    "engine_type": "1500cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 14.5
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Vitz/Yaris",
+    "year": 1998,
+    "engine_type": "1000cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 17.8
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Probox/Succeed",
+    "year": 1998,
+    "engine_type": "1500cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 13.1
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Premio/Allion",
+    "year": 1998,
+    "engine_type": "1800cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 12.2
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Land Cruiser",
+    "year": 1998,
+    "engine_type": "4200cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 8.2
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Prado",
+    "year": 1998,
+    "engine_type": "3000cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 9.4
+  },
+  {
+    "type": "Car",
+    "model": "Nissan Note",
+    "year": 1998,
+    "engine_type": "1200cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 16.0
+  },
+  {
+    "type": "Car",
+    "model": "Nissan X-Trail",
+    "year": 1998,
+    "engine_type": "2000cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 9.8
+  },
+  {
+    "type": "Car",
+    "model": "Subaru Forester",
+    "year": 1998,
+    "engine_type": "2000cc Turbo",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 9.6
+  },
+  {
+    "type": "Car",
+    "model": "Mazda Demio",
+    "year": 1998,
+    "engine_type": "1300cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 18.7
+  },
+  {
+    "type": "Car",
+    "model": "Volkswagen Golf",
+    "year": 1998,
+    "engine_type": "1400cc TSI",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 12.3
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Corolla (NZE/Fielder)",
+    "year": 1999,
+    "engine_type": "1500cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 14.7
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Vitz/Yaris",
+    "year": 1999,
+    "engine_type": "1000cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 18.4
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Probox/Succeed",
+    "year": 1999,
+    "engine_type": "1500cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 13.6
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Premio/Allion",
+    "year": 1999,
+    "engine_type": "1800cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 12.1
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Land Cruiser",
+    "year": 1999,
+    "engine_type": "4200cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 8.0
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Prado",
+    "year": 1999,
+    "engine_type": "3000cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 9.6
+  },
+  {
+    "type": "Car",
+    "model": "Nissan Note",
+    "year": 1999,
+    "engine_type": "1200cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 16.4
+  },
+  {
+    "type": "Car",
+    "model": "Nissan X-Trail",
+    "year": 1999,
+    "engine_type": "2000cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 10.7
+  },
+  {
+    "type": "Car",
+    "model": "Subaru Forester",
+    "year": 1999,
+    "engine_type": "2000cc Turbo",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 9.4
+  },
+  {
+    "type": "Car",
+    "model": "Mazda Demio",
+    "year": 1999,
+    "engine_type": "1300cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 18.4
+  },
+  {
+    "type": "Car",
+    "model": "Volkswagen Golf",
+    "year": 1999,
+    "engine_type": "1400cc TSI",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 12.9
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Corolla (NZE/Fielder)",
+    "year": 2000,
+    "engine_type": "1500cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 14.4
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Vitz/Yaris",
+    "year": 2000,
+    "engine_type": "1000cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 18.5
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Probox/Succeed",
+    "year": 2000,
+    "engine_type": "1500cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 13.1
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Premio/Allion",
+    "year": 2000,
+    "engine_type": "1800cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 12.7
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Land Cruiser",
+    "year": 2000,
+    "engine_type": "4200cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 8.6
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Prado",
+    "year": 2000,
+    "engine_type": "3000cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 9.8
+  },
+  {
+    "type": "Car",
+    "model": "Nissan Note",
+    "year": 2000,
+    "engine_type": "1200cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 16.4
+  },
+  {
+    "type": "Car",
+    "model": "Nissan X-Trail",
+    "year": 2000,
+    "engine_type": "2000cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 10.4
+  },
+  {
+    "type": "Car",
+    "model": "Subaru Forester",
+    "year": 2000,
+    "engine_type": "2000cc Turbo",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 9.6
+  },
+  {
+    "type": "Car",
+    "model": "Mazda Demio",
+    "year": 2000,
+    "engine_type": "1300cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 18.4
+  },
+  {
+    "type": "Car",
+    "model": "Volkswagen Golf",
+    "year": 2000,
+    "engine_type": "1400cc TSI",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 12.8
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Corolla (NZE/Fielder)",
+    "year": 2001,
+    "engine_type": "1500cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 14.9
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Vitz/Yaris",
+    "year": 2001,
+    "engine_type": "1000cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 18.4
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Probox/Succeed",
+    "year": 2001,
+    "engine_type": "1500cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 13.8
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Premio/Allion",
+    "year": 2001,
+    "engine_type": "1800cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 12.8
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Land Cruiser",
+    "year": 2001,
+    "engine_type": "4200cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 8.3
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Prado",
+    "year": 2001,
+    "engine_type": "3000cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 9.4
+  },
+  {
+    "type": "Car",
+    "model": "Nissan Note",
+    "year": 2001,
+    "engine_type": "1200cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 16.7
+  },
+  {
+    "type": "Car",
+    "model": "Nissan X-Trail",
+    "year": 2001,
+    "engine_type": "2000cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 10.5
+  },
+  {
+    "type": "Car",
+    "model": "Subaru Forester",
+    "year": 2001,
+    "engine_type": "2000cc Turbo",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 10.1
+  },
+  {
+    "type": "Car",
+    "model": "Mazda Demio",
+    "year": 2001,
+    "engine_type": "1300cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 18.8
+  },
+  {
+    "type": "Car",
+    "model": "Volkswagen Golf",
+    "year": 2001,
+    "engine_type": "1400cc TSI",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 12.9
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Corolla (NZE/Fielder)",
+    "year": 2002,
+    "engine_type": "1500cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 15.2
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Vitz/Yaris",
+    "year": 2002,
+    "engine_type": "1000cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 19.1
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Probox/Succeed",
+    "year": 2002,
+    "engine_type": "1500cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 13.9
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Premio/Allion",
+    "year": 2002,
+    "engine_type": "1800cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 13.1
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Land Cruiser",
+    "year": 2002,
+    "engine_type": "4200cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 9.2
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Prado",
+    "year": 2002,
+    "engine_type": "3000cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 10.1
+  },
+  {
+    "type": "Car",
+    "model": "Nissan Note",
+    "year": 2002,
+    "engine_type": "1200cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 16.7
+  },
+  {
+    "type": "Car",
+    "model": "Nissan X-Trail",
+    "year": 2002,
+    "engine_type": "2000cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 10.6
+  },
+  {
+    "type": "Car",
+    "model": "Subaru Forester",
+    "year": 2002,
+    "engine_type": "2000cc Turbo",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 9.9
+  },
+  {
+    "type": "Car",
+    "model": "Mazda Demio",
+    "year": 2002,
+    "engine_type": "1300cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 18.7
+  },
+  {
+    "type": "Car",
+    "model": "Volkswagen Golf",
+    "year": 2002,
+    "engine_type": "1400cc TSI",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 12.9
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Corolla (NZE/Fielder)",
+    "year": 2003,
+    "engine_type": "1500cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 15.1
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Vitz/Yaris",
+    "year": 2003,
+    "engine_type": "1000cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 18.9
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Probox/Succeed",
+    "year": 2003,
+    "engine_type": "1500cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 14.1
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Premio/Allion",
+    "year": 2003,
+    "engine_type": "1800cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 13.3
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Land Cruiser",
+    "year": 2003,
+    "engine_type": "4200cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 9.4
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Prado",
+    "year": 2003,
+    "engine_type": "3000cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 9.7
+  },
+  {
+    "type": "Car",
+    "model": "Nissan Note",
+    "year": 2003,
+    "engine_type": "1200cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 17.2
+  },
+  {
+    "type": "Car",
+    "model": "Nissan X-Trail",
+    "year": 2003,
+    "engine_type": "2000cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 10.8
+  },
+  {
+    "type": "Car",
+    "model": "Subaru Forester",
+    "year": 2003,
+    "engine_type": "2000cc Turbo",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 9.9
+  },
+  {
+    "type": "Car",
+    "model": "Mazda Demio",
+    "year": 2003,
+    "engine_type": "1300cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 19.0
+  },
+  {
+    "type": "Car",
+    "model": "Volkswagen Golf",
+    "year": 2003,
+    "engine_type": "1400cc TSI",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 12.6
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Corolla (NZE/Fielder)",
+    "year": 2004,
+    "engine_type": "1500cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 15.1
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Vitz/Yaris",
+    "year": 2004,
+    "engine_type": "1000cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 19.2
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Probox/Succeed",
+    "year": 2004,
+    "engine_type": "1500cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 14.3
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Premio/Allion",
+    "year": 2004,
+    "engine_type": "1800cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 13.6
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Land Cruiser",
+    "year": 2004,
+    "engine_type": "4200cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 9.0
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Prado",
+    "year": 2004,
+    "engine_type": "3000cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 10.2
+  },
+  {
+    "type": "Car",
+    "model": "Nissan Note",
+    "year": 2004,
+    "engine_type": "1200cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 16.8
+  },
+  {
+    "type": "Car",
+    "model": "Nissan X-Trail",
+    "year": 2004,
+    "engine_type": "2000cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 11.2
+  },
+  {
+    "type": "Car",
+    "model": "Subaru Forester",
+    "year": 2004,
+    "engine_type": "2000cc Turbo",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 9.8
+  },
+  {
+    "type": "Car",
+    "model": "Mazda Demio",
+    "year": 2004,
+    "engine_type": "1300cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 19.6
+  },
+  {
+    "type": "Car",
+    "model": "Volkswagen Golf",
+    "year": 2004,
+    "engine_type": "1400cc TSI",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 13.4
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Corolla (NZE/Fielder)",
+    "year": 2005,
+    "engine_type": "1500cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 15.0
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Vitz/Yaris",
+    "year": 2005,
+    "engine_type": "1000cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 19.1
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Probox/Succeed",
+    "year": 2005,
+    "engine_type": "1500cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 14.1
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Premio/Allion",
+    "year": 2005,
+    "engine_type": "1800cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 13.7
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Land Cruiser",
+    "year": 2005,
+    "engine_type": "4200cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 9.2
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Prado",
+    "year": 2005,
+    "engine_type": "3000cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 10.6
+  },
+  {
+    "type": "Car",
+    "model": "Nissan Note",
+    "year": 2005,
+    "engine_type": "1200cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 17.0
+  },
+  {
+    "type": "Car",
+    "model": "Nissan X-Trail",
+    "year": 2005,
+    "engine_type": "2000cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 11.8
+  },
+  {
+    "type": "Car",
+    "model": "Subaru Forester",
+    "year": 2005,
+    "engine_type": "2000cc Turbo",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 10.3
+  },
+  {
+    "type": "Car",
+    "model": "Mazda Demio",
+    "year": 2005,
+    "engine_type": "1300cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 19.3
+  },
+  {
+    "type": "Car",
+    "model": "Volkswagen Golf",
+    "year": 2005,
+    "engine_type": "1400cc TSI",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 13.8
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Corolla (NZE/Fielder)",
+    "year": 2006,
+    "engine_type": "1500cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 15.5
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Vitz/Yaris",
+    "year": 2006,
+    "engine_type": "1000cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 19.2
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Probox/Succeed",
+    "year": 2006,
+    "engine_type": "1500cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 15.0
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Premio/Allion",
+    "year": 2006,
+    "engine_type": "1800cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 13.1
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Land Cruiser",
+    "year": 2006,
+    "engine_type": "4200cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 9.4
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Prado",
+    "year": 2006,
+    "engine_type": "3000cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 10.1
+  },
+  {
+    "type": "Car",
+    "model": "Nissan Note",
+    "year": 2006,
+    "engine_type": "1200cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 17.2
+  },
+  {
+    "type": "Car",
+    "model": "Nissan X-Trail",
+    "year": 2006,
+    "engine_type": "2000cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 11.8
+  },
+  {
+    "type": "Car",
+    "model": "Subaru Forester",
+    "year": 2006,
+    "engine_type": "2000cc Turbo",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 10.2
+  },
+  {
+    "type": "Car",
+    "model": "Mazda Demio",
+    "year": 2006,
+    "engine_type": "1300cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 19.4
+  },
+  {
+    "type": "Car",
+    "model": "Volkswagen Golf",
+    "year": 2006,
+    "engine_type": "1400cc TSI",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 13.6
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Corolla (NZE/Fielder)",
+    "year": 2007,
+    "engine_type": "1500cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 15.9
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Vitz/Yaris",
+    "year": 2007,
+    "engine_type": "1000cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 19.2
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Probox/Succeed",
+    "year": 2007,
+    "engine_type": "1500cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 14.4
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Premio/Allion",
+    "year": 2007,
+    "engine_type": "1800cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 13.8
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Land Cruiser",
+    "year": 2007,
+    "engine_type": "4200cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 9.3
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Prado",
+    "year": 2007,
+    "engine_type": "3000cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 10.8
+  },
+  {
+    "type": "Car",
+    "model": "Nissan Note",
+    "year": 2007,
+    "engine_type": "1200cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 17.6
+  },
+  {
+    "type": "Car",
+    "model": "Nissan X-Trail",
+    "year": 2007,
+    "engine_type": "2000cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 11.2
+  },
+  {
+    "type": "Car",
+    "model": "Subaru Forester",
+    "year": 2007,
+    "engine_type": "2000cc Turbo",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 10.3
+  },
+  {
+    "type": "Car",
+    "model": "Mazda Demio",
+    "year": 2007,
+    "engine_type": "1300cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 19.3
+  },
+  {
+    "type": "Car",
+    "model": "Volkswagen Golf",
+    "year": 2007,
+    "engine_type": "1400cc TSI",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 13.5
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Corolla (NZE/Fielder)",
+    "year": 2008,
+    "engine_type": "1500cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 15.6
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Vitz/Yaris",
+    "year": 2008,
+    "engine_type": "1000cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 20.2
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Probox/Succeed",
+    "year": 2008,
+    "engine_type": "1500cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 15.1
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Premio/Allion",
+    "year": 2008,
+    "engine_type": "1800cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 13.3
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Land Cruiser",
+    "year": 2008,
+    "engine_type": "4200cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 9.3
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Prado",
+    "year": 2008,
+    "engine_type": "3000cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 10.8
+  },
+  {
+    "type": "Car",
+    "model": "Nissan Note",
+    "year": 2008,
+    "engine_type": "1200cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 17.8
+  },
+  {
+    "type": "Car",
+    "model": "Nissan X-Trail",
+    "year": 2008,
+    "engine_type": "2000cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 11.8
+  },
+  {
+    "type": "Car",
+    "model": "Subaru Forester",
+    "year": 2008,
+    "engine_type": "2000cc Turbo",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 10.6
+  },
+  {
+    "type": "Car",
+    "model": "Mazda Demio",
+    "year": 2008,
+    "engine_type": "1300cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 19.5
+  },
+  {
+    "type": "Car",
+    "model": "Volkswagen Golf",
+    "year": 2008,
+    "engine_type": "1400cc TSI",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 14.3
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Corolla (NZE/Fielder)",
+    "year": 2009,
+    "engine_type": "1500cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 16.4
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Vitz/Yaris",
+    "year": 2009,
+    "engine_type": "1000cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 19.5
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Probox/Succeed",
+    "year": 2009,
+    "engine_type": "1500cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 15.2
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Premio/Allion",
+    "year": 2009,
+    "engine_type": "1800cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 13.5
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Land Cruiser",
+    "year": 2009,
+    "engine_type": "4200cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 10.3
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Prado",
+    "year": 2009,
+    "engine_type": "3000cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 10.7
+  },
+  {
+    "type": "Car",
+    "model": "Nissan Note",
+    "year": 2009,
+    "engine_type": "1200cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 17.7
+  },
+  {
+    "type": "Car",
+    "model": "Nissan X-Trail",
+    "year": 2009,
+    "engine_type": "2000cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 11.5
+  },
+  {
+    "type": "Car",
+    "model": "Subaru Forester",
+    "year": 2009,
+    "engine_type": "2000cc Turbo",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 10.9
+  },
+  {
+    "type": "Car",
+    "model": "Mazda Demio",
+    "year": 2009,
+    "engine_type": "1300cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 19.8
+  },
+  {
+    "type": "Car",
+    "model": "Volkswagen Golf",
+    "year": 2009,
+    "engine_type": "1400cc TSI",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 14.4
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Corolla (NZE/Fielder)",
+    "year": 2010,
+    "engine_type": "1500cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 15.9
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Vitz/Yaris",
+    "year": 2010,
+    "engine_type": "1000cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 20.5
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Probox/Succeed",
+    "year": 2010,
+    "engine_type": "1500cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 15.2
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Premio/Allion",
+    "year": 2010,
+    "engine_type": "1800cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 14.1
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Land Cruiser",
+    "year": 2010,
+    "engine_type": "4200cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 10.3
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Prado",
+    "year": 2010,
+    "engine_type": "3000cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 11.6
+  },
+  {
+    "type": "Car",
+    "model": "Nissan Note",
+    "year": 2010,
+    "engine_type": "1200cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 18.4
+  },
+  {
+    "type": "Car",
+    "model": "Nissan X-Trail",
+    "year": 2010,
+    "engine_type": "2000cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 12.0
+  },
+  {
+    "type": "Car",
+    "model": "Subaru Forester",
+    "year": 2010,
+    "engine_type": "2000cc Turbo",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 11.6
+  },
+  {
+    "type": "Car",
+    "model": "Mazda Demio",
+    "year": 2010,
+    "engine_type": "1300cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 19.9
+  },
+  {
+    "type": "Car",
+    "model": "Volkswagen Golf",
+    "year": 2010,
+    "engine_type": "1400cc TSI",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 14.4
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Corolla (NZE/Fielder)",
+    "year": 2011,
+    "engine_type": "1500cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 16.2
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Vitz/Yaris",
+    "year": 2011,
+    "engine_type": "1000cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 20.1
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Probox/Succeed",
+    "year": 2011,
+    "engine_type": "1500cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 15.0
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Premio/Allion",
+    "year": 2011,
+    "engine_type": "1800cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 13.9
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Land Cruiser",
+    "year": 2011,
+    "engine_type": "4200cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 10.4
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Prado",
+    "year": 2011,
+    "engine_type": "3000cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 11.0
+  },
+  {
+    "type": "Car",
+    "model": "Nissan Note",
+    "year": 2011,
+    "engine_type": "1200cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 18.1
+  },
+  {
+    "type": "Car",
+    "model": "Nissan X-Trail",
+    "year": 2011,
+    "engine_type": "2000cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 12.6
+  },
+  {
+    "type": "Car",
+    "model": "Subaru Forester",
+    "year": 2011,
+    "engine_type": "2000cc Turbo",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 11.1
+  },
+  {
+    "type": "Car",
+    "model": "Mazda Demio",
+    "year": 2011,
+    "engine_type": "1300cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 19.8
+  },
+  {
+    "type": "Car",
+    "model": "Volkswagen Golf",
+    "year": 2011,
+    "engine_type": "1400cc TSI",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 14.7
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Corolla (NZE/Fielder)",
+    "year": 2012,
+    "engine_type": "1500cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 16.8
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Vitz/Yaris",
+    "year": 2012,
+    "engine_type": "1000cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 19.9
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Probox/Succeed",
+    "year": 2012,
+    "engine_type": "1500cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 15.8
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Premio/Allion",
+    "year": 2012,
+    "engine_type": "1800cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 14.7
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Land Cruiser",
+    "year": 2012,
+    "engine_type": "4200cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 9.9
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Prado",
+    "year": 2012,
+    "engine_type": "3000cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 11.5
+  },
+  {
+    "type": "Car",
+    "model": "Nissan Note",
+    "year": 2012,
+    "engine_type": "1200cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 17.9
+  },
+  {
+    "type": "Car",
+    "model": "Nissan X-Trail",
+    "year": 2012,
+    "engine_type": "2000cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 11.9
+  },
+  {
+    "type": "Car",
+    "model": "Subaru Forester",
+    "year": 2012,
+    "engine_type": "2000cc Turbo",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 11.5
+  },
+  {
+    "type": "Car",
+    "model": "Mazda Demio",
+    "year": 2012,
+    "engine_type": "1300cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 20.1
+  },
+  {
+    "type": "Car",
+    "model": "Volkswagen Golf",
+    "year": 2012,
+    "engine_type": "1400cc TSI",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 14.3
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Corolla (NZE/Fielder)",
+    "year": 2013,
+    "engine_type": "1500cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 16.3
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Vitz/Yaris",
+    "year": 2013,
+    "engine_type": "1000cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 20.3
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Probox/Succeed",
+    "year": 2013,
+    "engine_type": "1500cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 15.3
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Premio/Allion",
+    "year": 2013,
+    "engine_type": "1800cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 15.0
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Land Cruiser",
+    "year": 2013,
+    "engine_type": "4200cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 10.6
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Prado",
+    "year": 2013,
+    "engine_type": "3000cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 11.9
+  },
+  {
+    "type": "Car",
+    "model": "Nissan Note",
+    "year": 2013,
+    "engine_type": "1200cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 18.5
+  },
+  {
+    "type": "Car",
+    "model": "Nissan X-Trail",
+    "year": 2013,
+    "engine_type": "2000cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 13.0
+  },
+  {
+    "type": "Car",
+    "model": "Subaru Forester",
+    "year": 2013,
+    "engine_type": "2000cc Turbo",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 11.8
+  },
+  {
+    "type": "Car",
+    "model": "Mazda Demio",
+    "year": 2013,
+    "engine_type": "1300cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 20.7
+  },
+  {
+    "type": "Car",
+    "model": "Volkswagen Golf",
+    "year": 2013,
+    "engine_type": "1400cc TSI",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 14.7
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Corolla (NZE/Fielder)",
+    "year": 2014,
+    "engine_type": "1500cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 16.3
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Corolla (NZE/Fielder)",
+    "year": 2014,
+    "engine_type": "1500cc",
+    "is_hybrid": true,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 22.9
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Vitz/Yaris",
+    "year": 2014,
+    "engine_type": "1000cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 21.0
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Vitz/Yaris",
+    "year": 2014,
+    "engine_type": "1000cc",
+    "is_hybrid": true,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 29.4
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Probox/Succeed",
+    "year": 2014,
+    "engine_type": "1500cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 16.1
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Probox/Succeed",
+    "year": 2014,
+    "engine_type": "1500cc",
+    "is_hybrid": true,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 22.6
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Premio/Allion",
+    "year": 2014,
+    "engine_type": "1800cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 14.7
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Premio/Allion",
+    "year": 2014,
+    "engine_type": "1800cc",
+    "is_hybrid": true,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 20.6
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Land Cruiser",
+    "year": 2014,
+    "engine_type": "4200cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 10.9
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Prado",
+    "year": 2014,
+    "engine_type": "3000cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 12.1
+  },
+  {
+    "type": "Car",
+    "model": "Nissan Note",
+    "year": 2014,
+    "engine_type": "1200cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 18.8
+  },
+  {
+    "type": "Car",
+    "model": "Nissan Note",
+    "year": 2014,
+    "engine_type": "1200cc",
+    "is_hybrid": true,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 26.4
+  },
+  {
+    "type": "Car",
+    "model": "Nissan X-Trail",
+    "year": 2014,
+    "engine_type": "2000cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 12.8
+  },
+  {
+    "type": "Car",
+    "model": "Nissan X-Trail",
+    "year": 2014,
+    "engine_type": "2000cc",
+    "is_hybrid": true,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 17.9
+  },
+  {
+    "type": "Car",
+    "model": "Subaru Forester",
+    "year": 2014,
+    "engine_type": "2000cc Turbo",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 11.5
+  },
+  {
+    "type": "Car",
+    "model": "Subaru Forester",
+    "year": 2014,
+    "engine_type": "2000cc Turbo",
+    "is_hybrid": true,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 16.1
+  },
+  {
+    "type": "Car",
+    "model": "Mazda Demio",
+    "year": 2014,
+    "engine_type": "1300cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 20.8
+  },
+  {
+    "type": "Car",
+    "model": "Mazda Demio",
+    "year": 2014,
+    "engine_type": "1300cc",
+    "is_hybrid": true,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 29.1
+  },
+  {
+    "type": "Car",
+    "model": "Volkswagen Golf",
+    "year": 2014,
+    "engine_type": "1400cc TSI",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 14.7
+  },
+  {
+    "type": "Car",
+    "model": "Volkswagen Golf",
+    "year": 2014,
+    "engine_type": "1400cc TSI",
+    "is_hybrid": true,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 20.5
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Corolla (NZE/Fielder)",
+    "year": 2015,
+    "engine_type": "1500cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 16.9
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Corolla (NZE/Fielder)",
+    "year": 2015,
+    "engine_type": "1500cc",
+    "is_hybrid": true,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 23.6
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Vitz/Yaris",
+    "year": 2015,
+    "engine_type": "1000cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 20.6
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Vitz/Yaris",
+    "year": 2015,
+    "engine_type": "1000cc",
+    "is_hybrid": true,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 28.9
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Probox/Succeed",
+    "year": 2015,
+    "engine_type": "1500cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 16.1
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Probox/Succeed",
+    "year": 2015,
+    "engine_type": "1500cc",
+    "is_hybrid": true,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 22.6
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Premio/Allion",
+    "year": 2015,
+    "engine_type": "1800cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 15.1
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Premio/Allion",
+    "year": 2015,
+    "engine_type": "1800cc",
+    "is_hybrid": true,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 21.1
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Land Cruiser",
+    "year": 2015,
+    "engine_type": "4200cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 11.0
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Prado",
+    "year": 2015,
+    "engine_type": "3000cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 11.9
+  },
+  {
+    "type": "Car",
+    "model": "Nissan Note",
+    "year": 2015,
+    "engine_type": "1200cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 18.7
+  },
+  {
+    "type": "Car",
+    "model": "Nissan Note",
+    "year": 2015,
+    "engine_type": "1200cc",
+    "is_hybrid": true,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 26.2
+  },
+  {
+    "type": "Car",
+    "model": "Nissan X-Trail",
+    "year": 2015,
+    "engine_type": "2000cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 12.8
+  },
+  {
+    "type": "Car",
+    "model": "Nissan X-Trail",
+    "year": 2015,
+    "engine_type": "2000cc",
+    "is_hybrid": true,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 18.0
+  },
+  {
+    "type": "Car",
+    "model": "Subaru Forester",
+    "year": 2015,
+    "engine_type": "2000cc Turbo",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 11.9
+  },
+  {
+    "type": "Car",
+    "model": "Subaru Forester",
+    "year": 2015,
+    "engine_type": "2000cc Turbo",
+    "is_hybrid": true,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 16.6
+  },
+  {
+    "type": "Car",
+    "model": "Mazda Demio",
+    "year": 2015,
+    "engine_type": "1300cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 21.2
+  },
+  {
+    "type": "Car",
+    "model": "Mazda Demio",
+    "year": 2015,
+    "engine_type": "1300cc",
+    "is_hybrid": true,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 29.7
+  },
+  {
+    "type": "Car",
+    "model": "Volkswagen Golf",
+    "year": 2015,
+    "engine_type": "1400cc TSI",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 15.0
+  },
+  {
+    "type": "Car",
+    "model": "Volkswagen Golf",
+    "year": 2015,
+    "engine_type": "1400cc TSI",
+    "is_hybrid": true,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 21.1
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Corolla (NZE/Fielder)",
+    "year": 2016,
+    "engine_type": "1500cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 17.0
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Corolla (NZE/Fielder)",
+    "year": 2016,
+    "engine_type": "1500cc",
+    "is_hybrid": true,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 23.8
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Vitz/Yaris",
+    "year": 2016,
+    "engine_type": "1000cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 21.3
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Vitz/Yaris",
+    "year": 2016,
+    "engine_type": "1000cc",
+    "is_hybrid": true,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 29.8
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Probox/Succeed",
+    "year": 2016,
+    "engine_type": "1500cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 15.9
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Probox/Succeed",
+    "year": 2016,
+    "engine_type": "1500cc",
+    "is_hybrid": true,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 22.2
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Premio/Allion",
+    "year": 2016,
+    "engine_type": "1800cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 15.3
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Premio/Allion",
+    "year": 2016,
+    "engine_type": "1800cc",
+    "is_hybrid": true,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 21.5
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Land Cruiser",
+    "year": 2016,
+    "engine_type": "4200cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 11.4
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Prado",
+    "year": 2016,
+    "engine_type": "3000cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 12.5
+  },
+  {
+    "type": "Car",
+    "model": "Nissan Note",
+    "year": 2016,
+    "engine_type": "1200cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 19.1
+  },
+  {
+    "type": "Car",
+    "model": "Nissan Note",
+    "year": 2016,
+    "engine_type": "1200cc",
+    "is_hybrid": true,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 26.8
+  },
+  {
+    "type": "Car",
+    "model": "Nissan X-Trail",
+    "year": 2016,
+    "engine_type": "2000cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 12.7
+  },
+  {
+    "type": "Car",
+    "model": "Nissan X-Trail",
+    "year": 2016,
+    "engine_type": "2000cc",
+    "is_hybrid": true,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 17.7
+  },
+  {
+    "type": "Car",
+    "model": "Subaru Forester",
+    "year": 2016,
+    "engine_type": "2000cc Turbo",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 12.1
+  },
+  {
+    "type": "Car",
+    "model": "Subaru Forester",
+    "year": 2016,
+    "engine_type": "2000cc Turbo",
+    "is_hybrid": true,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 17.0
+  },
+  {
+    "type": "Car",
+    "model": "Mazda Demio",
+    "year": 2016,
+    "engine_type": "1300cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 21.5
+  },
+  {
+    "type": "Car",
+    "model": "Mazda Demio",
+    "year": 2016,
+    "engine_type": "1300cc",
+    "is_hybrid": true,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 30.1
+  },
+  {
+    "type": "Car",
+    "model": "Volkswagen Golf",
+    "year": 2016,
+    "engine_type": "1400cc TSI",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 14.5
+  },
+  {
+    "type": "Car",
+    "model": "Volkswagen Golf",
+    "year": 2016,
+    "engine_type": "1400cc TSI",
+    "is_hybrid": true,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 20.3
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Corolla (NZE/Fielder)",
+    "year": 2017,
+    "engine_type": "1500cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 16.9
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Corolla (NZE/Fielder)",
+    "year": 2017,
+    "engine_type": "1500cc",
+    "is_hybrid": true,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 23.6
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Vitz/Yaris",
+    "year": 2017,
+    "engine_type": "1000cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 20.9
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Vitz/Yaris",
+    "year": 2017,
+    "engine_type": "1000cc",
+    "is_hybrid": true,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 29.3
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Probox/Succeed",
+    "year": 2017,
+    "engine_type": "1500cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 16.2
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Probox/Succeed",
+    "year": 2017,
+    "engine_type": "1500cc",
+    "is_hybrid": true,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 22.7
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Premio/Allion",
+    "year": 2017,
+    "engine_type": "1800cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 15.6
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Premio/Allion",
+    "year": 2017,
+    "engine_type": "1800cc",
+    "is_hybrid": true,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 21.8
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Land Cruiser",
+    "year": 2017,
+    "engine_type": "4200cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 11.5
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Prado",
+    "year": 2017,
+    "engine_type": "3000cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 11.8
+  },
+  {
+    "type": "Car",
+    "model": "Nissan Note",
+    "year": 2017,
+    "engine_type": "1200cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 18.8
+  },
+  {
+    "type": "Car",
+    "model": "Nissan Note",
+    "year": 2017,
+    "engine_type": "1200cc",
+    "is_hybrid": true,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 26.3
+  },
+  {
+    "type": "Car",
+    "model": "Nissan X-Trail",
+    "year": 2017,
+    "engine_type": "2000cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 13.3
+  },
+  {
+    "type": "Car",
+    "model": "Nissan X-Trail",
+    "year": 2017,
+    "engine_type": "2000cc",
+    "is_hybrid": true,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 18.6
+  },
+  {
+    "type": "Car",
+    "model": "Subaru Forester",
+    "year": 2017,
+    "engine_type": "2000cc Turbo",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 11.8
+  },
+  {
+    "type": "Car",
+    "model": "Subaru Forester",
+    "year": 2017,
+    "engine_type": "2000cc Turbo",
+    "is_hybrid": true,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 16.5
+  },
+  {
+    "type": "Car",
+    "model": "Mazda Demio",
+    "year": 2017,
+    "engine_type": "1300cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 21.6
+  },
+  {
+    "type": "Car",
+    "model": "Mazda Demio",
+    "year": 2017,
+    "engine_type": "1300cc",
+    "is_hybrid": true,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 30.3
+  },
+  {
+    "type": "Car",
+    "model": "Volkswagen Golf",
+    "year": 2017,
+    "engine_type": "1400cc TSI",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 15.5
+  },
+  {
+    "type": "Car",
+    "model": "Volkswagen Golf",
+    "year": 2017,
+    "engine_type": "1400cc TSI",
+    "is_hybrid": true,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 21.7
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Corolla (NZE/Fielder)",
+    "year": 2018,
+    "engine_type": "1500cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 17.6
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Corolla (NZE/Fielder)",
+    "year": 2018,
+    "engine_type": "1500cc",
+    "is_hybrid": true,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 24.6
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Vitz/Yaris",
+    "year": 2018,
+    "engine_type": "1000cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 20.9
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Vitz/Yaris",
+    "year": 2018,
+    "engine_type": "1000cc",
+    "is_hybrid": true,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 29.2
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Probox/Succeed",
+    "year": 2018,
+    "engine_type": "1500cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 16.6
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Probox/Succeed",
+    "year": 2018,
+    "engine_type": "1500cc",
+    "is_hybrid": true,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 23.3
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Premio/Allion",
+    "year": 2018,
+    "engine_type": "1800cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 15.4
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Premio/Allion",
+    "year": 2018,
+    "engine_type": "1800cc",
+    "is_hybrid": true,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 21.6
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Land Cruiser",
+    "year": 2018,
+    "engine_type": "4200cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 11.7
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Prado",
+    "year": 2018,
+    "engine_type": "3000cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 12.0
+  },
+  {
+    "type": "Car",
+    "model": "Nissan Note",
+    "year": 2018,
+    "engine_type": "1200cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 19.8
+  },
+  {
+    "type": "Car",
+    "model": "Nissan Note",
+    "year": 2018,
+    "engine_type": "1200cc",
+    "is_hybrid": true,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 27.7
+  },
+  {
+    "type": "Car",
+    "model": "Nissan X-Trail",
+    "year": 2018,
+    "engine_type": "2000cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 13.7
+  },
+  {
+    "type": "Car",
+    "model": "Nissan X-Trail",
+    "year": 2018,
+    "engine_type": "2000cc",
+    "is_hybrid": true,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 19.1
+  },
+  {
+    "type": "Car",
+    "model": "Subaru Forester",
+    "year": 2018,
+    "engine_type": "2000cc Turbo",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 12.2
+  },
+  {
+    "type": "Car",
+    "model": "Subaru Forester",
+    "year": 2018,
+    "engine_type": "2000cc Turbo",
+    "is_hybrid": true,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 17.0
+  },
+  {
+    "type": "Car",
+    "model": "Mazda Demio",
+    "year": 2018,
+    "engine_type": "1300cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 21.0
+  },
+  {
+    "type": "Car",
+    "model": "Mazda Demio",
+    "year": 2018,
+    "engine_type": "1300cc",
+    "is_hybrid": true,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 29.5
+  },
+  {
+    "type": "Car",
+    "model": "Volkswagen Golf",
+    "year": 2018,
+    "engine_type": "1400cc TSI",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 15.2
+  },
+  {
+    "type": "Car",
+    "model": "Volkswagen Golf",
+    "year": 2018,
+    "engine_type": "1400cc TSI",
+    "is_hybrid": true,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 21.2
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Corolla (NZE/Fielder)",
+    "year": 2019,
+    "engine_type": "1500cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 17.9
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Corolla (NZE/Fielder)",
+    "year": 2019,
+    "engine_type": "1500cc",
+    "is_hybrid": true,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 25.0
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Vitz/Yaris",
+    "year": 2019,
+    "engine_type": "1000cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 21.1
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Vitz/Yaris",
+    "year": 2019,
+    "engine_type": "1000cc",
+    "is_hybrid": true,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 29.5
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Probox/Succeed",
+    "year": 2019,
+    "engine_type": "1500cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 16.4
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Probox/Succeed",
+    "year": 2019,
+    "engine_type": "1500cc",
+    "is_hybrid": true,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 23.0
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Premio/Allion",
+    "year": 2019,
+    "engine_type": "1800cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 15.6
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Premio/Allion",
+    "year": 2019,
+    "engine_type": "1800cc",
+    "is_hybrid": true,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 21.9
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Land Cruiser",
+    "year": 2019,
+    "engine_type": "4200cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 11.9
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Prado",
+    "year": 2019,
+    "engine_type": "3000cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 12.3
+  },
+  {
+    "type": "Car",
+    "model": "Nissan Note",
+    "year": 2019,
+    "engine_type": "1200cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 19.9
+  },
+  {
+    "type": "Car",
+    "model": "Nissan Note",
+    "year": 2019,
+    "engine_type": "1200cc",
+    "is_hybrid": true,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 27.9
+  },
+  {
+    "type": "Car",
+    "model": "Nissan X-Trail",
+    "year": 2019,
+    "engine_type": "2000cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 13.1
+  },
+  {
+    "type": "Car",
+    "model": "Nissan X-Trail",
+    "year": 2019,
+    "engine_type": "2000cc",
+    "is_hybrid": true,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 18.3
+  },
+  {
+    "type": "Car",
+    "model": "Subaru Forester",
+    "year": 2019,
+    "engine_type": "2000cc Turbo",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 12.1
+  },
+  {
+    "type": "Car",
+    "model": "Subaru Forester",
+    "year": 2019,
+    "engine_type": "2000cc Turbo",
+    "is_hybrid": true,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 16.9
+  },
+  {
+    "type": "Car",
+    "model": "Mazda Demio",
+    "year": 2019,
+    "engine_type": "1300cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 21.0
+  },
+  {
+    "type": "Car",
+    "model": "Mazda Demio",
+    "year": 2019,
+    "engine_type": "1300cc",
+    "is_hybrid": true,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 29.4
+  },
+  {
+    "type": "Car",
+    "model": "Volkswagen Golf",
+    "year": 2019,
+    "engine_type": "1400cc TSI",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 15.9
+  },
+  {
+    "type": "Car",
+    "model": "Volkswagen Golf",
+    "year": 2019,
+    "engine_type": "1400cc TSI",
+    "is_hybrid": true,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 22.3
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Corolla (NZE/Fielder)",
+    "year": 2020,
+    "engine_type": "1500cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 17.7
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Corolla (NZE/Fielder)",
+    "year": 2020,
+    "engine_type": "1500cc",
+    "is_hybrid": true,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 24.8
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Vitz/Yaris",
+    "year": 2020,
+    "engine_type": "1000cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 21.7
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Vitz/Yaris",
+    "year": 2020,
+    "engine_type": "1000cc",
+    "is_hybrid": true,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 30.3
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Probox/Succeed",
+    "year": 2020,
+    "engine_type": "1500cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 16.2
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Probox/Succeed",
+    "year": 2020,
+    "engine_type": "1500cc",
+    "is_hybrid": true,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 22.7
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Premio/Allion",
+    "year": 2020,
+    "engine_type": "1800cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 15.5
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Premio/Allion",
+    "year": 2020,
+    "engine_type": "1800cc",
+    "is_hybrid": true,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 21.7
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Land Cruiser",
+    "year": 2020,
+    "engine_type": "4200cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 11.1
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Prado",
+    "year": 2020,
+    "engine_type": "3000cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 12.1
+  },
+  {
+    "type": "Car",
+    "model": "Nissan Note",
+    "year": 2020,
+    "engine_type": "1200cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 19.3
+  },
+  {
+    "type": "Car",
+    "model": "Nissan Note",
+    "year": 2020,
+    "engine_type": "1200cc",
+    "is_hybrid": true,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 27.0
+  },
+  {
+    "type": "Car",
+    "model": "Nissan X-Trail",
+    "year": 2020,
+    "engine_type": "2000cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 13.7
+  },
+  {
+    "type": "Car",
+    "model": "Nissan X-Trail",
+    "year": 2020,
+    "engine_type": "2000cc",
+    "is_hybrid": true,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 19.2
+  },
+  {
+    "type": "Car",
+    "model": "Subaru Forester",
+    "year": 2020,
+    "engine_type": "2000cc Turbo",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 12.4
+  },
+  {
+    "type": "Car",
+    "model": "Subaru Forester",
+    "year": 2020,
+    "engine_type": "2000cc Turbo",
+    "is_hybrid": true,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 17.4
+  },
+  {
+    "type": "Car",
+    "model": "Mazda Demio",
+    "year": 2020,
+    "engine_type": "1300cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 22.0
+  },
+  {
+    "type": "Car",
+    "model": "Mazda Demio",
+    "year": 2020,
+    "engine_type": "1300cc",
+    "is_hybrid": true,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 30.8
+  },
+  {
+    "type": "Car",
+    "model": "Volkswagen Golf",
+    "year": 2020,
+    "engine_type": "1400cc TSI",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 15.9
+  },
+  {
+    "type": "Car",
+    "model": "Volkswagen Golf",
+    "year": 2020,
+    "engine_type": "1400cc TSI",
+    "is_hybrid": true,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 22.3
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Corolla (NZE/Fielder)",
+    "year": 2021,
+    "engine_type": "1500cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 17.8
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Corolla (NZE/Fielder)",
+    "year": 2021,
+    "engine_type": "1500cc",
+    "is_hybrid": true,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 25.0
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Vitz/Yaris",
+    "year": 2021,
+    "engine_type": "1000cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 21.5
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Vitz/Yaris",
+    "year": 2021,
+    "engine_type": "1000cc",
+    "is_hybrid": true,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 30.0
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Probox/Succeed",
+    "year": 2021,
+    "engine_type": "1500cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 17.0
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Probox/Succeed",
+    "year": 2021,
+    "engine_type": "1500cc",
+    "is_hybrid": true,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 23.7
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Premio/Allion",
+    "year": 2021,
+    "engine_type": "1800cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 16.0
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Premio/Allion",
+    "year": 2021,
+    "engine_type": "1800cc",
+    "is_hybrid": true,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 22.4
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Land Cruiser",
+    "year": 2021,
+    "engine_type": "4200cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 12.2
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Prado",
+    "year": 2021,
+    "engine_type": "3000cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 12.7
+  },
+  {
+    "type": "Car",
+    "model": "Nissan Note",
+    "year": 2021,
+    "engine_type": "1200cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 19.5
+  },
+  {
+    "type": "Car",
+    "model": "Nissan Note",
+    "year": 2021,
+    "engine_type": "1200cc",
+    "is_hybrid": true,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 27.3
+  },
+  {
+    "type": "Car",
+    "model": "Nissan X-Trail",
+    "year": 2021,
+    "engine_type": "2000cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 13.3
+  },
+  {
+    "type": "Car",
+    "model": "Nissan X-Trail",
+    "year": 2021,
+    "engine_type": "2000cc",
+    "is_hybrid": true,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 18.6
+  },
+  {
+    "type": "Car",
+    "model": "Subaru Forester",
+    "year": 2021,
+    "engine_type": "2000cc Turbo",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 13.1
+  },
+  {
+    "type": "Car",
+    "model": "Subaru Forester",
+    "year": 2021,
+    "engine_type": "2000cc Turbo",
+    "is_hybrid": true,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 18.3
+  },
+  {
+    "type": "Car",
+    "model": "Mazda Demio",
+    "year": 2021,
+    "engine_type": "1300cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 21.7
+  },
+  {
+    "type": "Car",
+    "model": "Mazda Demio",
+    "year": 2021,
+    "engine_type": "1300cc",
+    "is_hybrid": true,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 30.4
+  },
+  {
+    "type": "Car",
+    "model": "Volkswagen Golf",
+    "year": 2021,
+    "engine_type": "1400cc TSI",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 16.1
+  },
+  {
+    "type": "Car",
+    "model": "Volkswagen Golf",
+    "year": 2021,
+    "engine_type": "1400cc TSI",
+    "is_hybrid": true,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 22.5
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Corolla (NZE/Fielder)",
+    "year": 2022,
+    "engine_type": "1500cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 18.1
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Corolla (NZE/Fielder)",
+    "year": 2022,
+    "engine_type": "1500cc",
+    "is_hybrid": true,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 25.3
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Vitz/Yaris",
+    "year": 2022,
+    "engine_type": "1000cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 22.2
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Vitz/Yaris",
+    "year": 2022,
+    "engine_type": "1000cc",
+    "is_hybrid": true,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 31.1
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Probox/Succeed",
+    "year": 2022,
+    "engine_type": "1500cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 16.8
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Probox/Succeed",
+    "year": 2022,
+    "engine_type": "1500cc",
+    "is_hybrid": true,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 23.5
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Premio/Allion",
+    "year": 2022,
+    "engine_type": "1800cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 16.3
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Premio/Allion",
+    "year": 2022,
+    "engine_type": "1800cc",
+    "is_hybrid": true,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 22.8
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Land Cruiser",
+    "year": 2022,
+    "engine_type": "4200cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 11.8
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Prado",
+    "year": 2022,
+    "engine_type": "3000cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 13.2
+  },
+  {
+    "type": "Car",
+    "model": "Nissan Note",
+    "year": 2022,
+    "engine_type": "1200cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 19.8
+  },
+  {
+    "type": "Car",
+    "model": "Nissan Note",
+    "year": 2022,
+    "engine_type": "1200cc",
+    "is_hybrid": true,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 27.7
+  },
+  {
+    "type": "Car",
+    "model": "Nissan X-Trail",
+    "year": 2022,
+    "engine_type": "2000cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 13.8
+  },
+  {
+    "type": "Car",
+    "model": "Nissan X-Trail",
+    "year": 2022,
+    "engine_type": "2000cc",
+    "is_hybrid": true,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 19.3
+  },
+  {
+    "type": "Car",
+    "model": "Subaru Forester",
+    "year": 2022,
+    "engine_type": "2000cc Turbo",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 13.1
+  },
+  {
+    "type": "Car",
+    "model": "Subaru Forester",
+    "year": 2022,
+    "engine_type": "2000cc Turbo",
+    "is_hybrid": true,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 18.4
+  },
+  {
+    "type": "Car",
+    "model": "Mazda Demio",
+    "year": 2022,
+    "engine_type": "1300cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 21.7
+  },
+  {
+    "type": "Car",
+    "model": "Mazda Demio",
+    "year": 2022,
+    "engine_type": "1300cc",
+    "is_hybrid": true,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 30.4
+  },
+  {
+    "type": "Car",
+    "model": "Volkswagen Golf",
+    "year": 2022,
+    "engine_type": "1400cc TSI",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 15.5
+  },
+  {
+    "type": "Car",
+    "model": "Volkswagen Golf",
+    "year": 2022,
+    "engine_type": "1400cc TSI",
+    "is_hybrid": true,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 21.7
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Corolla (NZE/Fielder)",
+    "year": 2023,
+    "engine_type": "1500cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 17.6
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Corolla (NZE/Fielder)",
+    "year": 2023,
+    "engine_type": "1500cc",
+    "is_hybrid": true,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 24.7
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Vitz/Yaris",
+    "year": 2023,
+    "engine_type": "1000cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 21.9
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Vitz/Yaris",
+    "year": 2023,
+    "engine_type": "1000cc",
+    "is_hybrid": true,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 30.6
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Probox/Succeed",
+    "year": 2023,
+    "engine_type": "1500cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 17.1
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Probox/Succeed",
+    "year": 2023,
+    "engine_type": "1500cc",
+    "is_hybrid": true,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 23.9
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Premio/Allion",
+    "year": 2023,
+    "engine_type": "1800cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 16.3
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Premio/Allion",
+    "year": 2023,
+    "engine_type": "1800cc",
+    "is_hybrid": true,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 22.8
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Land Cruiser",
+    "year": 2023,
+    "engine_type": "4200cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 12.0
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Prado",
+    "year": 2023,
+    "engine_type": "3000cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 13.0
+  },
+  {
+    "type": "Car",
+    "model": "Nissan Note",
+    "year": 2023,
+    "engine_type": "1200cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 19.8
+  },
+  {
+    "type": "Car",
+    "model": "Nissan Note",
+    "year": 2023,
+    "engine_type": "1200cc",
+    "is_hybrid": true,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 27.7
+  },
+  {
+    "type": "Car",
+    "model": "Nissan X-Trail",
+    "year": 2023,
+    "engine_type": "2000cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 13.6
+  },
+  {
+    "type": "Car",
+    "model": "Nissan X-Trail",
+    "year": 2023,
+    "engine_type": "2000cc",
+    "is_hybrid": true,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 19.0
+  },
+  {
+    "type": "Car",
+    "model": "Subaru Forester",
+    "year": 2023,
+    "engine_type": "2000cc Turbo",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 13.1
+  },
+  {
+    "type": "Car",
+    "model": "Subaru Forester",
+    "year": 2023,
+    "engine_type": "2000cc Turbo",
+    "is_hybrid": true,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 18.3
+  },
+  {
+    "type": "Car",
+    "model": "Mazda Demio",
+    "year": 2023,
+    "engine_type": "1300cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 21.7
+  },
+  {
+    "type": "Car",
+    "model": "Mazda Demio",
+    "year": 2023,
+    "engine_type": "1300cc",
+    "is_hybrid": true,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 30.4
+  },
+  {
+    "type": "Car",
+    "model": "Volkswagen Golf",
+    "year": 2023,
+    "engine_type": "1400cc TSI",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 16.4
+  },
+  {
+    "type": "Car",
+    "model": "Volkswagen Golf",
+    "year": 2023,
+    "engine_type": "1400cc TSI",
+    "is_hybrid": true,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 23.0
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Corolla (NZE/Fielder)",
+    "year": 2024,
+    "engine_type": "1500cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 18.7
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Corolla (NZE/Fielder)",
+    "year": 2024,
+    "engine_type": "1500cc",
+    "is_hybrid": true,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 26.2
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Vitz/Yaris",
+    "year": 2024,
+    "engine_type": "1000cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 21.9
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Vitz/Yaris",
+    "year": 2024,
+    "engine_type": "1000cc",
+    "is_hybrid": true,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 30.6
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Probox/Succeed",
+    "year": 2024,
+    "engine_type": "1500cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 17.2
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Probox/Succeed",
+    "year": 2024,
+    "engine_type": "1500cc",
+    "is_hybrid": true,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 24.1
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Premio/Allion",
+    "year": 2024,
+    "engine_type": "1800cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 16.3
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Premio/Allion",
+    "year": 2024,
+    "engine_type": "1800cc",
+    "is_hybrid": true,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 22.8
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Land Cruiser",
+    "year": 2024,
+    "engine_type": "4200cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 12.0
+  },
+  {
+    "type": "Car",
+    "model": "Toyota Prado",
+    "year": 2024,
+    "engine_type": "3000cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 13.6
+  },
+  {
+    "type": "Car",
+    "model": "Nissan Note",
+    "year": 2024,
+    "engine_type": "1200cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 19.9
+  },
+  {
+    "type": "Car",
+    "model": "Nissan Note",
+    "year": 2024,
+    "engine_type": "1200cc",
+    "is_hybrid": true,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 27.8
+  },
+  {
+    "type": "Car",
+    "model": "Nissan X-Trail",
+    "year": 2024,
+    "engine_type": "2000cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 14.2
+  },
+  {
+    "type": "Car",
+    "model": "Nissan X-Trail",
+    "year": 2024,
+    "engine_type": "2000cc",
+    "is_hybrid": true,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 19.8
+  },
+  {
+    "type": "Car",
+    "model": "Subaru Forester",
+    "year": 2024,
+    "engine_type": "2000cc Turbo",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 13.3
+  },
+  {
+    "type": "Car",
+    "model": "Subaru Forester",
+    "year": 2024,
+    "engine_type": "2000cc Turbo",
+    "is_hybrid": true,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 18.6
+  },
+  {
+    "type": "Car",
+    "model": "Mazda Demio",
+    "year": 2024,
+    "engine_type": "1300cc",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 22.0
+  },
+  {
+    "type": "Car",
+    "model": "Mazda Demio",
+    "year": 2024,
+    "engine_type": "1300cc",
+    "is_hybrid": true,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 30.9
+  },
+  {
+    "type": "Car",
+    "model": "Volkswagen Golf",
+    "year": 2024,
+    "engine_type": "1400cc TSI",
+    "is_hybrid": false,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 16.3
+  },
+  {
+    "type": "Car",
+    "model": "Volkswagen Golf",
+    "year": 2024,
+    "engine_type": "1400cc TSI",
+    "is_hybrid": true,
+    "fuel_type": "Petrol",
+    "consumption_kpl": 22.9
+  },
+  {
+    "type": "Truck",
+    "model": "Isuzu FRR",
+    "year": 1996,
+    "engine_type": "8200cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 5.0
+  },
+  {
+    "type": "Truck",
+    "model": "Isuzu NQR",
+    "year": 1996,
+    "engine_type": "5200cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 6.0
+  },
+  {
+    "type": "Truck",
+    "model": "Mitsubishi Fuso Fighter",
+    "year": 1996,
+    "engine_type": "7500cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 4.5
+  },
+  {
+    "type": "Truck",
+    "model": "Mitsubishi Canter",
+    "year": 1996,
+    "engine_type": "4200cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 7.0
+  },
+  {
+    "type": "Truck",
+    "model": "Mercedes Actros (Trailer)",
+    "year": 1996,
+    "engine_type": "12000cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 2.5
+  },
+  {
+    "type": "Truck",
+    "model": "Hino 500",
+    "year": 1996,
+    "engine_type": "7600cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 5.0
+  },
+  {
+    "type": "Truck",
+    "model": "Tata 2516",
+    "year": 1996,
+    "engine_type": "6000cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 3.5
+  },
+  {
+    "type": "Truck",
+    "model": "Scania R-Series",
+    "year": 1996,
+    "engine_type": "13000cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 3.0
+  },
+  {
+    "type": "Truck",
+    "model": "Isuzu FRR",
+    "year": 1997,
+    "engine_type": "8200cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 5.0
+  },
+  {
+    "type": "Truck",
+    "model": "Isuzu NQR",
+    "year": 1997,
+    "engine_type": "5200cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 6.0
+  },
+  {
+    "type": "Truck",
+    "model": "Mitsubishi Fuso Fighter",
+    "year": 1997,
+    "engine_type": "7500cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 4.5
+  },
+  {
+    "type": "Truck",
+    "model": "Mitsubishi Canter",
+    "year": 1997,
+    "engine_type": "4200cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 7.0
+  },
+  {
+    "type": "Truck",
+    "model": "Mercedes Actros (Trailer)",
+    "year": 1997,
+    "engine_type": "12000cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 2.5
+  },
+  {
+    "type": "Truck",
+    "model": "Hino 500",
+    "year": 1997,
+    "engine_type": "7600cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 5.0
+  },
+  {
+    "type": "Truck",
+    "model": "Tata 2516",
+    "year": 1997,
+    "engine_type": "6000cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 3.5
+  },
+  {
+    "type": "Truck",
+    "model": "Scania R-Series",
+    "year": 1997,
+    "engine_type": "13000cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 3.0
+  },
+  {
+    "type": "Truck",
+    "model": "Isuzu FRR",
+    "year": 1998,
+    "engine_type": "8200cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 5.1
+  },
+  {
+    "type": "Truck",
+    "model": "Isuzu NQR",
+    "year": 1998,
+    "engine_type": "5200cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 6.1
+  },
+  {
+    "type": "Truck",
+    "model": "Mitsubishi Fuso Fighter",
+    "year": 1998,
+    "engine_type": "7500cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 4.6
+  },
+  {
+    "type": "Truck",
+    "model": "Mitsubishi Canter",
+    "year": 1998,
+    "engine_type": "4200cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 7.1
+  },
+  {
+    "type": "Truck",
+    "model": "Mercedes Actros (Trailer)",
+    "year": 1998,
+    "engine_type": "12000cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 2.6
+  },
+  {
+    "type": "Truck",
+    "model": "Hino 500",
+    "year": 1998,
+    "engine_type": "7600cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 5.1
+  },
+  {
+    "type": "Truck",
+    "model": "Tata 2516",
+    "year": 1998,
+    "engine_type": "6000cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 3.6
+  },
+  {
+    "type": "Truck",
+    "model": "Scania R-Series",
+    "year": 1998,
+    "engine_type": "13000cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 3.1
+  },
+  {
+    "type": "Truck",
+    "model": "Isuzu FRR",
+    "year": 1999,
+    "engine_type": "8200cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 5.2
+  },
+  {
+    "type": "Truck",
+    "model": "Isuzu NQR",
+    "year": 1999,
+    "engine_type": "5200cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 6.2
+  },
+  {
+    "type": "Truck",
+    "model": "Mitsubishi Fuso Fighter",
+    "year": 1999,
+    "engine_type": "7500cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 4.7
+  },
+  {
+    "type": "Truck",
+    "model": "Mitsubishi Canter",
+    "year": 1999,
+    "engine_type": "4200cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 7.2
+  },
+  {
+    "type": "Truck",
+    "model": "Mercedes Actros (Trailer)",
+    "year": 1999,
+    "engine_type": "12000cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 2.6
+  },
+  {
+    "type": "Truck",
+    "model": "Hino 500",
+    "year": 1999,
+    "engine_type": "7600cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 5.2
+  },
+  {
+    "type": "Truck",
+    "model": "Tata 2516",
+    "year": 1999,
+    "engine_type": "6000cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 3.6
+  },
+  {
+    "type": "Truck",
+    "model": "Scania R-Series",
+    "year": 1999,
+    "engine_type": "13000cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 3.1
+  },
+  {
+    "type": "Truck",
+    "model": "Isuzu FRR",
+    "year": 2000,
+    "engine_type": "8200cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 5.2
+  },
+  {
+    "type": "Truck",
+    "model": "Isuzu NQR",
+    "year": 2000,
+    "engine_type": "5200cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 6.2
+  },
+  {
+    "type": "Truck",
+    "model": "Mitsubishi Fuso Fighter",
+    "year": 2000,
+    "engine_type": "7500cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 4.7
+  },
+  {
+    "type": "Truck",
+    "model": "Mitsubishi Canter",
+    "year": 2000,
+    "engine_type": "4200cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 7.2
+  },
+  {
+    "type": "Truck",
+    "model": "Mercedes Actros (Trailer)",
+    "year": 2000,
+    "engine_type": "12000cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 2.7
+  },
+  {
+    "type": "Truck",
+    "model": "Hino 500",
+    "year": 2000,
+    "engine_type": "7600cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 5.2
+  },
+  {
+    "type": "Truck",
+    "model": "Tata 2516",
+    "year": 2000,
+    "engine_type": "6000cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 3.7
+  },
+  {
+    "type": "Truck",
+    "model": "Scania R-Series",
+    "year": 2000,
+    "engine_type": "13000cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 3.2
+  },
+  {
+    "type": "Truck",
+    "model": "Isuzu FRR",
+    "year": 2001,
+    "engine_type": "8200cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 5.2
+  },
+  {
+    "type": "Truck",
+    "model": "Isuzu NQR",
+    "year": 2001,
+    "engine_type": "5200cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 6.2
+  },
+  {
+    "type": "Truck",
+    "model": "Mitsubishi Fuso Fighter",
+    "year": 2001,
+    "engine_type": "7500cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 4.8
+  },
+  {
+    "type": "Truck",
+    "model": "Mitsubishi Canter",
+    "year": 2001,
+    "engine_type": "4200cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 7.2
+  },
+  {
+    "type": "Truck",
+    "model": "Mercedes Actros (Trailer)",
+    "year": 2001,
+    "engine_type": "12000cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 2.8
+  },
+  {
+    "type": "Truck",
+    "model": "Hino 500",
+    "year": 2001,
+    "engine_type": "7600cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 5.2
+  },
+  {
+    "type": "Truck",
+    "model": "Tata 2516",
+    "year": 2001,
+    "engine_type": "6000cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 3.8
+  },
+  {
+    "type": "Truck",
+    "model": "Scania R-Series",
+    "year": 2001,
+    "engine_type": "13000cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 3.2
+  },
+  {
+    "type": "Truck",
+    "model": "Isuzu FRR",
+    "year": 2002,
+    "engine_type": "8200cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 5.3
+  },
+  {
+    "type": "Truck",
+    "model": "Isuzu NQR",
+    "year": 2002,
+    "engine_type": "5200cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 6.3
+  },
+  {
+    "type": "Truck",
+    "model": "Mitsubishi Fuso Fighter",
+    "year": 2002,
+    "engine_type": "7500cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 4.8
+  },
+  {
+    "type": "Truck",
+    "model": "Mitsubishi Canter",
+    "year": 2002,
+    "engine_type": "4200cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 7.3
+  },
+  {
+    "type": "Truck",
+    "model": "Mercedes Actros (Trailer)",
+    "year": 2002,
+    "engine_type": "12000cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 2.8
+  },
+  {
+    "type": "Truck",
+    "model": "Hino 500",
+    "year": 2002,
+    "engine_type": "7600cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 5.3
+  },
+  {
+    "type": "Truck",
+    "model": "Tata 2516",
+    "year": 2002,
+    "engine_type": "6000cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 3.8
+  },
+  {
+    "type": "Truck",
+    "model": "Scania R-Series",
+    "year": 2002,
+    "engine_type": "13000cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 3.3
+  },
+  {
+    "type": "Truck",
+    "model": "Isuzu FRR",
+    "year": 2003,
+    "engine_type": "8200cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 5.3
+  },
+  {
+    "type": "Truck",
+    "model": "Isuzu NQR",
+    "year": 2003,
+    "engine_type": "5200cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 6.3
+  },
+  {
+    "type": "Truck",
+    "model": "Mitsubishi Fuso Fighter",
+    "year": 2003,
+    "engine_type": "7500cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 4.8
+  },
+  {
+    "type": "Truck",
+    "model": "Mitsubishi Canter",
+    "year": 2003,
+    "engine_type": "4200cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 7.3
+  },
+  {
+    "type": "Truck",
+    "model": "Mercedes Actros (Trailer)",
+    "year": 2003,
+    "engine_type": "12000cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 2.9
+  },
+  {
+    "type": "Truck",
+    "model": "Hino 500",
+    "year": 2003,
+    "engine_type": "7600cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 5.3
+  },
+  {
+    "type": "Truck",
+    "model": "Tata 2516",
+    "year": 2003,
+    "engine_type": "6000cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 3.9
+  },
+  {
+    "type": "Truck",
+    "model": "Scania R-Series",
+    "year": 2003,
+    "engine_type": "13000cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 3.4
+  },
+  {
+    "type": "Truck",
+    "model": "Isuzu FRR",
+    "year": 2004,
+    "engine_type": "8200cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 5.4
+  },
+  {
+    "type": "Truck",
+    "model": "Isuzu NQR",
+    "year": 2004,
+    "engine_type": "5200cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 6.4
+  },
+  {
+    "type": "Truck",
+    "model": "Mitsubishi Fuso Fighter",
+    "year": 2004,
+    "engine_type": "7500cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 4.9
+  },
+  {
+    "type": "Truck",
+    "model": "Mitsubishi Canter",
+    "year": 2004,
+    "engine_type": "4200cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 7.4
+  },
+  {
+    "type": "Truck",
+    "model": "Mercedes Actros (Trailer)",
+    "year": 2004,
+    "engine_type": "12000cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 2.9
+  },
+  {
+    "type": "Truck",
+    "model": "Hino 500",
+    "year": 2004,
+    "engine_type": "7600cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 5.4
+  },
+  {
+    "type": "Truck",
+    "model": "Tata 2516",
+    "year": 2004,
+    "engine_type": "6000cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 3.9
+  },
+  {
+    "type": "Truck",
+    "model": "Scania R-Series",
+    "year": 2004,
+    "engine_type": "13000cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 3.4
+  },
+  {
+    "type": "Truck",
+    "model": "Isuzu FRR",
+    "year": 2005,
+    "engine_type": "8200cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 5.5
+  },
+  {
+    "type": "Truck",
+    "model": "Isuzu NQR",
+    "year": 2005,
+    "engine_type": "5200cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 6.5
+  },
+  {
+    "type": "Truck",
+    "model": "Mitsubishi Fuso Fighter",
+    "year": 2005,
+    "engine_type": "7500cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 5.0
+  },
+  {
+    "type": "Truck",
+    "model": "Mitsubishi Canter",
+    "year": 2005,
+    "engine_type": "4200cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 7.5
+  },
+  {
+    "type": "Truck",
+    "model": "Mercedes Actros (Trailer)",
+    "year": 2005,
+    "engine_type": "12000cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 3.0
+  },
+  {
+    "type": "Truck",
+    "model": "Hino 500",
+    "year": 2005,
+    "engine_type": "7600cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 5.5
+  },
+  {
+    "type": "Truck",
+    "model": "Tata 2516",
+    "year": 2005,
+    "engine_type": "6000cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 4.0
+  },
+  {
+    "type": "Truck",
+    "model": "Scania R-Series",
+    "year": 2005,
+    "engine_type": "13000cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 3.5
+  },
+  {
+    "type": "Truck",
+    "model": "Isuzu FRR",
+    "year": 2006,
+    "engine_type": "8200cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 5.5
+  },
+  {
+    "type": "Truck",
+    "model": "Isuzu NQR",
+    "year": 2006,
+    "engine_type": "5200cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 6.5
+  },
+  {
+    "type": "Truck",
+    "model": "Mitsubishi Fuso Fighter",
+    "year": 2006,
+    "engine_type": "7500cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 5.0
+  },
+  {
+    "type": "Truck",
+    "model": "Mitsubishi Canter",
+    "year": 2006,
+    "engine_type": "4200cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 7.5
+  },
+  {
+    "type": "Truck",
+    "model": "Mercedes Actros (Trailer)",
+    "year": 2006,
+    "engine_type": "12000cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 3.0
+  },
+  {
+    "type": "Truck",
+    "model": "Hino 500",
+    "year": 2006,
+    "engine_type": "7600cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 5.5
+  },
+  {
+    "type": "Truck",
+    "model": "Tata 2516",
+    "year": 2006,
+    "engine_type": "6000cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 4.0
+  },
+  {
+    "type": "Truck",
+    "model": "Scania R-Series",
+    "year": 2006,
+    "engine_type": "13000cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 3.5
+  },
+  {
+    "type": "Truck",
+    "model": "Isuzu FRR",
+    "year": 2007,
+    "engine_type": "8200cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 5.5
+  },
+  {
+    "type": "Truck",
+    "model": "Isuzu NQR",
+    "year": 2007,
+    "engine_type": "5200cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 6.5
+  },
+  {
+    "type": "Truck",
+    "model": "Mitsubishi Fuso Fighter",
+    "year": 2007,
+    "engine_type": "7500cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 5.0
+  },
+  {
+    "type": "Truck",
+    "model": "Mitsubishi Canter",
+    "year": 2007,
+    "engine_type": "4200cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 7.5
+  },
+  {
+    "type": "Truck",
+    "model": "Mercedes Actros (Trailer)",
+    "year": 2007,
+    "engine_type": "12000cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 3.0
+  },
+  {
+    "type": "Truck",
+    "model": "Hino 500",
+    "year": 2007,
+    "engine_type": "7600cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 5.5
+  },
+  {
+    "type": "Truck",
+    "model": "Tata 2516",
+    "year": 2007,
+    "engine_type": "6000cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 4.0
+  },
+  {
+    "type": "Truck",
+    "model": "Scania R-Series",
+    "year": 2007,
+    "engine_type": "13000cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 3.5
+  },
+  {
+    "type": "Truck",
+    "model": "Isuzu FRR",
+    "year": 2008,
+    "engine_type": "8200cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 5.6
+  },
+  {
+    "type": "Truck",
+    "model": "Isuzu NQR",
+    "year": 2008,
+    "engine_type": "5200cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 6.6
+  },
+  {
+    "type": "Truck",
+    "model": "Mitsubishi Fuso Fighter",
+    "year": 2008,
+    "engine_type": "7500cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 5.1
+  },
+  {
+    "type": "Truck",
+    "model": "Mitsubishi Canter",
+    "year": 2008,
+    "engine_type": "4200cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 7.6
+  },
+  {
+    "type": "Truck",
+    "model": "Mercedes Actros (Trailer)",
+    "year": 2008,
+    "engine_type": "12000cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 3.1
+  },
+  {
+    "type": "Truck",
+    "model": "Hino 500",
+    "year": 2008,
+    "engine_type": "7600cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 5.6
+  },
+  {
+    "type": "Truck",
+    "model": "Tata 2516",
+    "year": 2008,
+    "engine_type": "6000cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 4.1
+  },
+  {
+    "type": "Truck",
+    "model": "Scania R-Series",
+    "year": 2008,
+    "engine_type": "13000cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 3.6
+  },
+  {
+    "type": "Truck",
+    "model": "Isuzu FRR",
+    "year": 2009,
+    "engine_type": "8200cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 5.7
+  },
+  {
+    "type": "Truck",
+    "model": "Isuzu NQR",
+    "year": 2009,
+    "engine_type": "5200cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 6.7
+  },
+  {
+    "type": "Truck",
+    "model": "Mitsubishi Fuso Fighter",
+    "year": 2009,
+    "engine_type": "7500cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 5.2
+  },
+  {
+    "type": "Truck",
+    "model": "Mitsubishi Canter",
+    "year": 2009,
+    "engine_type": "4200cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 7.7
+  },
+  {
+    "type": "Truck",
+    "model": "Mercedes Actros (Trailer)",
+    "year": 2009,
+    "engine_type": "12000cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 3.1
+  },
+  {
+    "type": "Truck",
+    "model": "Hino 500",
+    "year": 2009,
+    "engine_type": "7600cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 5.7
+  },
+  {
+    "type": "Truck",
+    "model": "Tata 2516",
+    "year": 2009,
+    "engine_type": "6000cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 4.2
+  },
+  {
+    "type": "Truck",
+    "model": "Scania R-Series",
+    "year": 2009,
+    "engine_type": "13000cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 3.6
+  },
+  {
+    "type": "Truck",
+    "model": "Isuzu FRR",
+    "year": 2010,
+    "engine_type": "8200cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 5.7
+  },
+  {
+    "type": "Truck",
+    "model": "Isuzu NQR",
+    "year": 2010,
+    "engine_type": "5200cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 6.7
+  },
+  {
+    "type": "Truck",
+    "model": "Mitsubishi Fuso Fighter",
+    "year": 2010,
+    "engine_type": "7500cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 5.2
+  },
+  {
+    "type": "Truck",
+    "model": "Mitsubishi Canter",
+    "year": 2010,
+    "engine_type": "4200cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 7.7
+  },
+  {
+    "type": "Truck",
+    "model": "Mercedes Actros (Trailer)",
+    "year": 2010,
+    "engine_type": "12000cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 3.2
+  },
+  {
+    "type": "Truck",
+    "model": "Hino 500",
+    "year": 2010,
+    "engine_type": "7600cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 5.7
+  },
+  {
+    "type": "Truck",
+    "model": "Tata 2516",
+    "year": 2010,
+    "engine_type": "6000cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 4.2
+  },
+  {
+    "type": "Truck",
+    "model": "Scania R-Series",
+    "year": 2010,
+    "engine_type": "13000cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 3.7
+  },
+  {
+    "type": "Truck",
+    "model": "Isuzu FRR",
+    "year": 2011,
+    "engine_type": "8200cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 5.8
+  },
+  {
+    "type": "Truck",
+    "model": "Isuzu NQR",
+    "year": 2011,
+    "engine_type": "5200cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 6.8
+  },
+  {
+    "type": "Truck",
+    "model": "Mitsubishi Fuso Fighter",
+    "year": 2011,
+    "engine_type": "7500cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 5.2
+  },
+  {
+    "type": "Truck",
+    "model": "Mitsubishi Canter",
+    "year": 2011,
+    "engine_type": "4200cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 7.8
+  },
+  {
+    "type": "Truck",
+    "model": "Mercedes Actros (Trailer)",
+    "year": 2011,
+    "engine_type": "12000cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 3.2
+  },
+  {
+    "type": "Truck",
+    "model": "Hino 500",
+    "year": 2011,
+    "engine_type": "7600cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 5.8
+  },
+  {
+    "type": "Truck",
+    "model": "Tata 2516",
+    "year": 2011,
+    "engine_type": "6000cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 4.2
+  },
+  {
+    "type": "Truck",
+    "model": "Scania R-Series",
+    "year": 2011,
+    "engine_type": "13000cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 3.8
+  },
+  {
+    "type": "Truck",
+    "model": "Isuzu FRR",
+    "year": 2012,
+    "engine_type": "8200cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 5.8
+  },
+  {
+    "type": "Truck",
+    "model": "Isuzu NQR",
+    "year": 2012,
+    "engine_type": "5200cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 6.8
+  },
+  {
+    "type": "Truck",
+    "model": "Mitsubishi Fuso Fighter",
+    "year": 2012,
+    "engine_type": "7500cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 5.3
+  },
+  {
+    "type": "Truck",
+    "model": "Mitsubishi Canter",
+    "year": 2012,
+    "engine_type": "4200cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 7.8
+  },
+  {
+    "type": "Truck",
+    "model": "Mercedes Actros (Trailer)",
+    "year": 2012,
+    "engine_type": "12000cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 3.3
+  },
+  {
+    "type": "Truck",
+    "model": "Hino 500",
+    "year": 2012,
+    "engine_type": "7600cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 5.8
+  },
+  {
+    "type": "Truck",
+    "model": "Tata 2516",
+    "year": 2012,
+    "engine_type": "6000cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 4.3
+  },
+  {
+    "type": "Truck",
+    "model": "Scania R-Series",
+    "year": 2012,
+    "engine_type": "13000cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 3.8
+  },
+  {
+    "type": "Truck",
+    "model": "Isuzu FRR",
+    "year": 2013,
+    "engine_type": "8200cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 5.8
+  },
+  {
+    "type": "Truck",
+    "model": "Isuzu NQR",
+    "year": 2013,
+    "engine_type": "5200cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 6.8
+  },
+  {
+    "type": "Truck",
+    "model": "Mitsubishi Fuso Fighter",
+    "year": 2013,
+    "engine_type": "7500cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 5.3
+  },
+  {
+    "type": "Truck",
+    "model": "Mitsubishi Canter",
+    "year": 2013,
+    "engine_type": "4200cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 7.8
+  },
+  {
+    "type": "Truck",
+    "model": "Mercedes Actros (Trailer)",
+    "year": 2013,
+    "engine_type": "12000cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 3.4
+  },
+  {
+    "type": "Truck",
+    "model": "Hino 500",
+    "year": 2013,
+    "engine_type": "7600cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 5.8
+  },
+  {
+    "type": "Truck",
+    "model": "Tata 2516",
+    "year": 2013,
+    "engine_type": "6000cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 4.3
+  },
+  {
+    "type": "Truck",
+    "model": "Scania R-Series",
+    "year": 2013,
+    "engine_type": "13000cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 3.9
+  },
+  {
+    "type": "Truck",
+    "model": "Isuzu FRR",
+    "year": 2014,
+    "engine_type": "8200cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 5.9
+  },
+  {
+    "type": "Truck",
+    "model": "Isuzu NQR",
+    "year": 2014,
+    "engine_type": "5200cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 6.9
+  },
+  {
+    "type": "Truck",
+    "model": "Mitsubishi Fuso Fighter",
+    "year": 2014,
+    "engine_type": "7500cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 5.4
+  },
+  {
+    "type": "Truck",
+    "model": "Mitsubishi Canter",
+    "year": 2014,
+    "engine_type": "4200cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 7.9
+  },
+  {
+    "type": "Truck",
+    "model": "Mercedes Actros (Trailer)",
+    "year": 2014,
+    "engine_type": "12000cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 3.4
+  },
+  {
+    "type": "Truck",
+    "model": "Hino 500",
+    "year": 2014,
+    "engine_type": "7600cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 5.9
+  },
+  {
+    "type": "Truck",
+    "model": "Tata 2516",
+    "year": 2014,
+    "engine_type": "6000cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 4.4
+  },
+  {
+    "type": "Truck",
+    "model": "Scania R-Series",
+    "year": 2014,
+    "engine_type": "13000cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 3.9
+  },
+  {
+    "type": "Truck",
+    "model": "Isuzu FRR",
+    "year": 2015,
+    "engine_type": "8200cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 6.0
+  },
+  {
+    "type": "Truck",
+    "model": "Isuzu NQR",
+    "year": 2015,
+    "engine_type": "5200cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 7.0
+  },
+  {
+    "type": "Truck",
+    "model": "Mitsubishi Fuso Fighter",
+    "year": 2015,
+    "engine_type": "7500cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 5.5
+  },
+  {
+    "type": "Truck",
+    "model": "Mitsubishi Canter",
+    "year": 2015,
+    "engine_type": "4200cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 8.0
+  },
+  {
+    "type": "Truck",
+    "model": "Mercedes Actros (Trailer)",
+    "year": 2015,
+    "engine_type": "12000cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 3.5
+  },
+  {
+    "type": "Truck",
+    "model": "Hino 500",
+    "year": 2015,
+    "engine_type": "7600cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 6.0
+  },
+  {
+    "type": "Truck",
+    "model": "Tata 2516",
+    "year": 2015,
+    "engine_type": "6000cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 4.5
+  },
+  {
+    "type": "Truck",
+    "model": "Scania R-Series",
+    "year": 2015,
+    "engine_type": "13000cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 4.0
+  },
+  {
+    "type": "Truck",
+    "model": "Isuzu FRR",
+    "year": 2016,
+    "engine_type": "8200cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 6.0
+  },
+  {
+    "type": "Truck",
+    "model": "Isuzu NQR",
+    "year": 2016,
+    "engine_type": "5200cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 7.0
+  },
+  {
+    "type": "Truck",
+    "model": "Mitsubishi Fuso Fighter",
+    "year": 2016,
+    "engine_type": "7500cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 5.5
+  },
+  {
+    "type": "Truck",
+    "model": "Mitsubishi Canter",
+    "year": 2016,
+    "engine_type": "4200cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 8.0
+  },
+  {
+    "type": "Truck",
+    "model": "Mercedes Actros (Trailer)",
+    "year": 2016,
+    "engine_type": "12000cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 3.5
+  },
+  {
+    "type": "Truck",
+    "model": "Hino 500",
+    "year": 2016,
+    "engine_type": "7600cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 6.0
+  },
+  {
+    "type": "Truck",
+    "model": "Tata 2516",
+    "year": 2016,
+    "engine_type": "6000cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 4.5
+  },
+  {
+    "type": "Truck",
+    "model": "Scania R-Series",
+    "year": 2016,
+    "engine_type": "13000cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 4.0
+  },
+  {
+    "type": "Truck",
+    "model": "Isuzu FRR",
+    "year": 2017,
+    "engine_type": "8200cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 6.0
+  },
+  {
+    "type": "Truck",
+    "model": "Isuzu NQR",
+    "year": 2017,
+    "engine_type": "5200cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 7.0
+  },
+  {
+    "type": "Truck",
+    "model": "Mitsubishi Fuso Fighter",
+    "year": 2017,
+    "engine_type": "7500cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 5.5
+  },
+  {
+    "type": "Truck",
+    "model": "Mitsubishi Canter",
+    "year": 2017,
+    "engine_type": "4200cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 8.1
+  },
+  {
+    "type": "Truck",
+    "model": "Mercedes Actros (Trailer)",
+    "year": 2017,
+    "engine_type": "12000cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 3.5
+  },
+  {
+    "type": "Truck",
+    "model": "Hino 500",
+    "year": 2017,
+    "engine_type": "7600cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 6.0
+  },
+  {
+    "type": "Truck",
+    "model": "Tata 2516",
+    "year": 2017,
+    "engine_type": "6000cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 4.5
+  },
+  {
+    "type": "Truck",
+    "model": "Scania R-Series",
+    "year": 2017,
+    "engine_type": "13000cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 4.0
+  },
+  {
+    "type": "Truck",
+    "model": "Isuzu FRR",
+    "year": 2018,
+    "engine_type": "8200cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 6.1
+  },
+  {
+    "type": "Truck",
+    "model": "Isuzu NQR",
+    "year": 2018,
+    "engine_type": "5200cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 7.1
+  },
+  {
+    "type": "Truck",
+    "model": "Mitsubishi Fuso Fighter",
+    "year": 2018,
+    "engine_type": "7500cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 5.6
+  },
+  {
+    "type": "Truck",
+    "model": "Mitsubishi Canter",
+    "year": 2018,
+    "engine_type": "4200cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 8.1
+  },
+  {
+    "type": "Truck",
+    "model": "Mercedes Actros (Trailer)",
+    "year": 2018,
+    "engine_type": "12000cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 3.6
+  },
+  {
+    "type": "Truck",
+    "model": "Hino 500",
+    "year": 2018,
+    "engine_type": "7600cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 6.1
+  },
+  {
+    "type": "Truck",
+    "model": "Tata 2516",
+    "year": 2018,
+    "engine_type": "6000cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 4.6
+  },
+  {
+    "type": "Truck",
+    "model": "Scania R-Series",
+    "year": 2018,
+    "engine_type": "13000cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 4.1
+  },
+  {
+    "type": "Truck",
+    "model": "Isuzu FRR",
+    "year": 2019,
+    "engine_type": "8200cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 6.2
+  },
+  {
+    "type": "Truck",
+    "model": "Isuzu NQR",
+    "year": 2019,
+    "engine_type": "5200cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 7.2
+  },
+  {
+    "type": "Truck",
+    "model": "Mitsubishi Fuso Fighter",
+    "year": 2019,
+    "engine_type": "7500cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 5.7
+  },
+  {
+    "type": "Truck",
+    "model": "Mitsubishi Canter",
+    "year": 2019,
+    "engine_type": "4200cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 8.2
+  },
+  {
+    "type": "Truck",
+    "model": "Mercedes Actros (Trailer)",
+    "year": 2019,
+    "engine_type": "12000cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 3.7
+  },
+  {
+    "type": "Truck",
+    "model": "Hino 500",
+    "year": 2019,
+    "engine_type": "7600cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 6.2
+  },
+  {
+    "type": "Truck",
+    "model": "Tata 2516",
+    "year": 2019,
+    "engine_type": "6000cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 4.7
+  },
+  {
+    "type": "Truck",
+    "model": "Scania R-Series",
+    "year": 2019,
+    "engine_type": "13000cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 4.2
+  },
+  {
+    "type": "Truck",
+    "model": "Isuzu FRR",
+    "year": 2020,
+    "engine_type": "8200cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 6.2
+  },
+  {
+    "type": "Truck",
+    "model": "Isuzu NQR",
+    "year": 2020,
+    "engine_type": "5200cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 7.2
+  },
+  {
+    "type": "Truck",
+    "model": "Mitsubishi Fuso Fighter",
+    "year": 2020,
+    "engine_type": "7500cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 5.7
+  },
+  {
+    "type": "Truck",
+    "model": "Mitsubishi Canter",
+    "year": 2020,
+    "engine_type": "4200cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 8.2
+  },
+  {
+    "type": "Truck",
+    "model": "Mercedes Actros (Trailer)",
+    "year": 2020,
+    "engine_type": "12000cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 3.7
+  },
+  {
+    "type": "Truck",
+    "model": "Hino 500",
+    "year": 2020,
+    "engine_type": "7600cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 6.2
+  },
+  {
+    "type": "Truck",
+    "model": "Tata 2516",
+    "year": 2020,
+    "engine_type": "6000cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 4.7
+  },
+  {
+    "type": "Truck",
+    "model": "Scania R-Series",
+    "year": 2020,
+    "engine_type": "13000cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 4.2
+  },
+  {
+    "type": "Truck",
+    "model": "Isuzu FRR",
+    "year": 2021,
+    "engine_type": "8200cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 6.2
+  },
+  {
+    "type": "Truck",
+    "model": "Isuzu NQR",
+    "year": 2021,
+    "engine_type": "5200cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 7.2
+  },
+  {
+    "type": "Truck",
+    "model": "Mitsubishi Fuso Fighter",
+    "year": 2021,
+    "engine_type": "7500cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 5.8
+  },
+  {
+    "type": "Truck",
+    "model": "Mitsubishi Canter",
+    "year": 2021,
+    "engine_type": "4200cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 8.2
+  },
+  {
+    "type": "Truck",
+    "model": "Mercedes Actros (Trailer)",
+    "year": 2021,
+    "engine_type": "12000cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 3.8
+  },
+  {
+    "type": "Truck",
+    "model": "Hino 500",
+    "year": 2021,
+    "engine_type": "7600cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 6.2
+  },
+  {
+    "type": "Truck",
+    "model": "Tata 2516",
+    "year": 2021,
+    "engine_type": "6000cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 4.8
+  },
+  {
+    "type": "Truck",
+    "model": "Scania R-Series",
+    "year": 2021,
+    "engine_type": "13000cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 4.2
+  },
+  {
+    "type": "Truck",
+    "model": "Isuzu FRR",
+    "year": 2022,
+    "engine_type": "8200cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 6.3
+  },
+  {
+    "type": "Truck",
+    "model": "Isuzu NQR",
+    "year": 2022,
+    "engine_type": "5200cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 7.3
+  },
+  {
+    "type": "Truck",
+    "model": "Mitsubishi Fuso Fighter",
+    "year": 2022,
+    "engine_type": "7500cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 5.8
+  },
+  {
+    "type": "Truck",
+    "model": "Mitsubishi Canter",
+    "year": 2022,
+    "engine_type": "4200cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 8.3
+  },
+  {
+    "type": "Truck",
+    "model": "Mercedes Actros (Trailer)",
+    "year": 2022,
+    "engine_type": "12000cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 3.8
+  },
+  {
+    "type": "Truck",
+    "model": "Hino 500",
+    "year": 2022,
+    "engine_type": "7600cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 6.3
+  },
+  {
+    "type": "Truck",
+    "model": "Tata 2516",
+    "year": 2022,
+    "engine_type": "6000cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 4.8
+  },
+  {
+    "type": "Truck",
+    "model": "Scania R-Series",
+    "year": 2022,
+    "engine_type": "13000cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 4.3
+  },
+  {
+    "type": "Truck",
+    "model": "Isuzu FRR",
+    "year": 2023,
+    "engine_type": "8200cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 6.3
+  },
+  {
+    "type": "Truck",
+    "model": "Isuzu NQR",
+    "year": 2023,
+    "engine_type": "5200cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 7.3
+  },
+  {
+    "type": "Truck",
+    "model": "Mitsubishi Fuso Fighter",
+    "year": 2023,
+    "engine_type": "7500cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 5.8
+  },
+  {
+    "type": "Truck",
+    "model": "Mitsubishi Canter",
+    "year": 2023,
+    "engine_type": "4200cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 8.3
+  },
+  {
+    "type": "Truck",
+    "model": "Mercedes Actros (Trailer)",
+    "year": 2023,
+    "engine_type": "12000cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 3.9
+  },
+  {
+    "type": "Truck",
+    "model": "Hino 500",
+    "year": 2023,
+    "engine_type": "7600cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 6.3
+  },
+  {
+    "type": "Truck",
+    "model": "Tata 2516",
+    "year": 2023,
+    "engine_type": "6000cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 4.8
+  },
+  {
+    "type": "Truck",
+    "model": "Scania R-Series",
+    "year": 2023,
+    "engine_type": "13000cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 4.3
+  },
+  {
+    "type": "Truck",
+    "model": "Isuzu FRR",
+    "year": 2024,
+    "engine_type": "8200cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 6.4
+  },
+  {
+    "type": "Truck",
+    "model": "Isuzu NQR",
+    "year": 2024,
+    "engine_type": "5200cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 7.4
+  },
+  {
+    "type": "Truck",
+    "model": "Mitsubishi Fuso Fighter",
+    "year": 2024,
+    "engine_type": "7500cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 5.9
+  },
+  {
+    "type": "Truck",
+    "model": "Mitsubishi Canter",
+    "year": 2024,
+    "engine_type": "4200cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 8.4
+  },
+  {
+    "type": "Truck",
+    "model": "Mercedes Actros (Trailer)",
+    "year": 2024,
+    "engine_type": "12000cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 3.9
+  },
+  {
+    "type": "Truck",
+    "model": "Hino 500",
+    "year": 2024,
+    "engine_type": "7600cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 6.4
+  },
+  {
+    "type": "Truck",
+    "model": "Tata 2516",
+    "year": 2024,
+    "engine_type": "6000cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 4.9
+  },
+  {
+    "type": "Truck",
+    "model": "Scania R-Series",
+    "year": 2024,
+    "engine_type": "13000cc",
+    "is_hybrid": false,
+    "fuel_type": "Diesel",
+    "consumption_kpl": 4.4
+  }
+]
